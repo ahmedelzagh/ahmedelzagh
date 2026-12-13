@@ -28,6 +28,9 @@ the Future of Egypt Authority for Sustainable Development.
 - **GreenByteBazaar** — E-commerce graduation project with AI-driven product
   compatibility checks and real-time messaging. Awarded **Best Graduation
   Project** in my department.
+- **[VouchGuard](https://github.com/ahmedelzagh/VouchGuard)** — TypeScript and
+  Discord.js bot with SQLite persistence, role-based vouch workflows,
+  validation rules, and Docker deployment.
 - **[PixelPerch](https://github.com/ahmedelzagh/PixelPerch)** — Maintaining a
   personal Windows 11 fork, focusing on taskbar recovery, multi-monitor DPI,
   clipboard privacy, fullscreen behavior, and Windows CI.
