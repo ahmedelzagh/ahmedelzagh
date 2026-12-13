@@ -31,6 +31,9 @@ the Future of Egypt Authority for Sustainable Development.
 - **[VouchGuard](https://github.com/ahmedelzagh/VouchGuard)** — TypeScript and
   Discord.js bot with SQLite persistence, role-based vouch workflows,
   validation rules, and Docker deployment.
+- **[Finansly](https://github.com/ahmedelzagh/Finansly)** — Flask dashboard
+  for tracking asset values, integrating market rates, exporting summaries,
+  and sending Telegram alerts.
 - **[PixelPerch](https://github.com/ahmedelzagh/PixelPerch)** — Maintaining a
   personal Windows 11 fork, focusing on taskbar recovery, multi-monitor DPI,
   clipboard privacy, fullscreen behavior, and Windows CI.
