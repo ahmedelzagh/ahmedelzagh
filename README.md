@@ -25,12 +25,12 @@ the Future of Egypt Authority for Sustainable Development.
 
 ## Selected Projects
 
-- **GreenByteBazaar** — Graduation project, awarded **Best Graduation Project**
-  in my department. The public [web](https://github.com/GreenByteBazaar/greenbytes-bazaar-web),
+- **[GreenByteBazaar MVP](https://github.com/GreenByteBazaar/GreenByteBazaar-MVP-public)**
+  — Next.js and PostgreSQL graduation project, awarded **Best Graduation
+  Project** in my department. Separate [web](https://github.com/GreenByteBazaar/greenbytes-bazaar-web),
   [backend API](https://github.com/GreenByteBazaar/greenbytes-bazaar-backend-public),
   and [Android](https://github.com/GreenByteBazaar/greenbyte-bazaar-android)
-  repositories are early prototypes; they do not yet implement the planned
-  shopping, compatibility, or messaging flows.
+  repos are early prototypes, not the current full application.
 - **[VouchGuard](https://github.com/ahmedelzagh/VouchGuard)** — TypeScript and
   Discord.js bot with SQLite persistence, role-based vouch workflows,
   validation rules, and Docker deployment.
