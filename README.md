@@ -26,7 +26,8 @@ the Future of Egypt Authority for Sustainable Development.
 ## Selected Projects
 
 - **GreenByteBazaar** — Graduation project, awarded **Best Graduation Project**
-  in my department. The public [web](https://github.com/GreenByteBazaar/greenbytes-bazaar-web)
+  in my department. The public [web](https://github.com/GreenByteBazaar/greenbytes-bazaar-web),
+  [backend API](https://github.com/GreenByteBazaar/greenbytes-bazaar-backend-public),
   and [Android](https://github.com/GreenByteBazaar/greenbyte-bazaar-android)
   repositories are early prototypes; they do not yet implement the planned
   shopping, compatibility, or messaging flows.
