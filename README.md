@@ -25,9 +25,11 @@ the Future of Egypt Authority for Sustainable Development.
 
 ## Selected Projects
 
-- **GreenByteBazaar** — E-commerce graduation project with AI-driven product
-  compatibility checks and real-time messaging. Awarded **Best Graduation
-  Project** in my department.
+- **GreenByteBazaar** — Graduation project, awarded **Best Graduation Project**
+  in my department. The public [web](https://github.com/GreenByteBazaar/greenbytes-bazaar-web)
+  and [Android](https://github.com/GreenByteBazaar/greenbyte-bazaar-android)
+  repositories are early prototypes; they do not yet implement the planned
+  shopping, compatibility, or messaging flows.
 - **[VouchGuard](https://github.com/ahmedelzagh/VouchGuard)** — TypeScript and
   Discord.js bot with SQLite persistence, role-based vouch workflows,
   validation rules, and Docker deployment.
