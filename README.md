@@ -4,9 +4,9 @@
 
 <a href="https://www.linkedin.com/in/ahmed-elzagh" target="_blank" rel="noopener noreferrer">LinkedIn</a> · Egypt
 
-I build web applications with React and Next.js, with attention to responsive
-interfaces, server-side features, and what happens after launch: performance,
-maintainability, and reliable deployments.
+I build and operate infrastructure on a Proxmox homelab running 30+ containerised services,
+with Prometheus monitoring and off-site backups to DigitalOcean, automated through Jenkins
+and GitHub Actions. I also have a full-stack background in React and Next.js.
 
 At bolder., I contributed to the core Next.js platform by building responsive
 interfaces and server-side features, writing technical documentation, and
@@ -42,5 +42,6 @@ I am currently completing mandatory military service as an IT Specialist.
 ## Skills
 
 - Docker, Prometheus, CI/CD, Linux, Proxmox, Tailscale, Jenkins, GitHub Actions, Networking, Git, Ansible
+Full-stack: React, Next.js, TypeScript, Node.js
 
 For project details or collaboration, <a href="https://www.linkedin.com/in/ahmed-elzagh" target="_blank" rel="noopener noreferrer">connect with me on LinkedIn</a>.
