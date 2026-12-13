@@ -20,7 +20,7 @@ the Future of Egypt Authority for Sustainable Development.
 
 - **IT Specialist (Military Service)** · Future of Egypt Authority for
   Sustainable Development · Jul 2026–Present · Cairo
-- **Homelab & Self-Hosted Infrastructure** · Independent · Jul 2025–Apr 2026
+- **Homelab & Self-Hosted Infrastructure** · Independent · Apr 2025–Apr 2026
 - **Software Developer** · bolder. · Jul 2024–Jul 2025
 
 ## Selected Projects
