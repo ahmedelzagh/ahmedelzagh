@@ -42,6 +42,6 @@ I am currently completing mandatory military service as an IT Specialist.
 ## Skills
 
 - Docker, Prometheus, CI/CD, Linux, Proxmox, Tailscale, Jenkins, GitHub Actions, Networking, Git, Ansible
-Full-stack: React, Next.js, TypeScript, Node.js
+- Full-stack: React, Next.js, TypeScript, Node.js
 
 For project details or collaboration, <a href="https://www.linkedin.com/in/ahmed-elzagh" target="_blank" rel="noopener noreferrer">connect with me on LinkedIn</a>.
