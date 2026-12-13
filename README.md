@@ -1,8 +1,8 @@
 # Ahmed Elzagh
 
-**Frontend Engineer | React, Next.js, TypeScript | Node.js, AWS, Docker, CI/CD**
+**DevOps & Platform Engineer | Docker, Linux, CI/CD, Prometheus | AWS & Terraform in progress | Remote**
 
-<a href="https://www.linkedin.com/in/ahmed-elzagh" target="_blank" rel="noopener noreferrer">LinkedIn</a> · Cairo, Egypt
+<a href="https://www.linkedin.com/in/ahmed-elzagh" target="_blank" rel="noopener noreferrer">LinkedIn</a> · Egypt
 
 I build web applications with React and Next.js, with attention to responsive
 interfaces, server-side features, and what happens after launch: performance,
@@ -13,13 +13,11 @@ interfaces and server-side features, writing technical documentation, and
 reviewing code with the team. I also ran a Proxmox homelab with containerized
 services, Tailscale networking, and self-hosted project deployments.
 
-I am currently completing mandatory military service as an IT Specialist at
-the Future of Egypt Authority for Sustainable Development.
+I am currently completing mandatory military service as an IT Specialist.
 
 ## Experience
 
-- **IT Specialist (Military Service)** · Future of Egypt Authority for
-  Sustainable Development · Jul 2026–Present · Cairo
+- **IT Specialist (Military Service)** · Jul 2026–Present
 - **Homelab & Self-Hosted Infrastructure** · Independent · Apr 2025–Present
 - **Software Developer** · bolder. · Jul 2024–Jul 2025
 
@@ -43,9 +41,6 @@ the Future of Egypt Authority for Sustainable Development.
 
 ## Skills
 
-- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
-- **Backend:** Node.js
-- **Cloud & delivery:** AWS, Docker, CI/CD, Git, GitHub Actions
-- **Systems:** Linux, Proxmox, Tailscale
+- Docker, Prometheus, CI/CD, Linux, Proxmox, Tailscale, Jenkins, GitHub Actions, Networking, Git, Ansible
 
 For project details or collaboration, <a href="https://www.linkedin.com/in/ahmed-elzagh" target="_blank" rel="noopener noreferrer">connect with me on LinkedIn</a>.
