@@ -2,7 +2,7 @@
 
 **Frontend Engineer | React, Next.js, TypeScript | Node.js, AWS, Docker, CI/CD**
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-elzagh) · Cairo, Egypt
+<a href="https://www.linkedin.com/in/ahmed-elzagh" target="_blank" rel="noopener noreferrer">LinkedIn</a> · Cairo, Egypt
 
 I build web applications with React and Next.js, with attention to responsive
 interfaces, server-side features, and what happens after launch: performance,
@@ -48,4 +48,4 @@ the Future of Egypt Authority for Sustainable Development.
 - **Cloud & delivery:** AWS, Docker, CI/CD, Git, GitHub Actions
 - **Systems:** Linux, Proxmox, Tailscale
 
-For project details or collaboration, [connect with me on LinkedIn](https://www.linkedin.com/in/ahmed-elzagh).
+For project details or collaboration, <a href="https://www.linkedin.com/in/ahmed-elzagh" target="_blank" rel="noopener noreferrer">connect with me on LinkedIn</a>.
